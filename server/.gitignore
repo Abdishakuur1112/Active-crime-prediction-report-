@@ -1,3 +1,4 @@
-node_modules
+# Ignore node modules and cache
+node_modules/
+.cache/
 .env
-uploads/
